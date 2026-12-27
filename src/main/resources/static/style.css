@@ -11,3 +11,26 @@ body.light{color-scheme:light;--bg:#f5f4fa;--panel:#fff;--panel2:#f2effa;--text:
 .college-name-banner{margin:18px 0 0;padding:15px 20px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(100deg,#211c36,#171624);color:#e8ddff;text-align:center;font:800 clamp(13px,1.6vw,20px) Manrope;letter-spacing:.7px;line-height:1.4}
 body.light .college-name-banner{background:linear-gradient(100deg,#eee8fb,#f8f6fc);color:#493477;border-color:#e1d7f5}
 @media(max-width:650px){.college-name-banner{margin-top:12px;padding:12px 10px;font-size:12px;letter-spacing:.2px}}
+
+/* White and sky-blue campus theme */
+:root{color-scheme:light;--bg:#f4faff;--panel:#ffffff;--panel2:#edf7ff;--text:#18324a;--muted:#668096;--line:#d8eaf7;--purple:#39a9e8;--lav:#168bd0;--green:#24a879}
+body{background:var(--bg);color:var(--text)}
+.sidebar{background:#fff;border-right-color:#d8eaf7}
+.brand{color:#18324a}.brand-icon{background:linear-gradient(135deg,#70c8f5,#258fce)}
+.nav-item{color:#58758d}.nav-item.active,.nav-item:hover{background:#e6f5ff;color:#087fbe}
+.theme-btn{background:#fff;color:#18324a;border-color:#d8eaf7}.login-btn,.primary-btn{background:#42afe8;color:#fff}
+.welcome{background:radial-gradient(ellipse at 78% 30%,#c8ebff 0%,transparent 42%),linear-gradient(115deg,#e5f5ff,#f8fcff 68%);border-color:#c7e7fa}
+.eyebrow.light{color:#168bd0}.welcome h2 em{color:#168bd0}.welcome p{color:#58758d}
+.orb-one{background:#62bdec}.orb-two{background:#8bd5f7}.art-card{border-color:#b7def4;background:#ffffffc9;box-shadow:0 18px 35px #5b9fc333}.art-card span{color:#168bd0}.art-card small{color:#668096}
+.stat,.panel{background:#fff;border-color:#d8eaf7}.task-row,.role-list>div{border-top-color:#e2eff8}
+.text-btn{color:#168bd0}.purple{background:#e3f4ff;color:#168bd0}.blue{background:#e5f3ff;color:#278bc7}.green{background:#e4f8f0;color:#16865f}
+.progress{background:#e3f4ff;color:#168bd0}.pending{background:#fff4dc;color:#a66a0a}.done{background:#e4f8f0;color:#16865f}
+.tag-row span{background:#edf7ff;color:#41637d;border-color:#d8eaf7}
+.modal{background:#fff;border-color:#d8eaf7}.modal input{background:#f6fbff;color:#18324a;border-color:#d8eaf7}.close{color:#18324a}
+.role-tabs button{background:#f2f9ff;color:#58758d;border-color:#d8eaf7}.role-tabs button.selected{background:#e3f4ff;color:#087fbe;border-color:#75c6ed}
+body.light{--bg:#f4faff;--panel:#fff;--panel2:#edf7ff;--text:#18324a;--muted:#668096;--line:#d8eaf7}
+body.light .sidebar{background:#fff}body.light .brand{color:#18324a}body.light .nav-item{color:#58758d}body.light .nav-item.active{background:#e6f5ff;color:#087fbe}
+body.light .welcome{background:radial-gradient(ellipse at 78% 30%,#c8ebff 0%,transparent 42%),linear-gradient(115deg,#e5f5ff,#f8fcff 68%);border-color:#c7e7fa}body.light .welcome p{color:#58758d}
+body.light .task-info b,body.light .role-list b{color:#18324a}body.light .modal{background:#fff}body.light .modal input{background:#f6fbff;color:#18324a}body.light .role-tabs button{background:#f2f9ff;color:#58758d}body.light .role-tabs button.selected{background:#e3f4ff;color:#087fbe}
+.college-name-text{margin:18px 0 0;padding:4px 0;color:#168bd0;text-align:center;font:800 clamp(13px,1.6vw,20px) Manrope;letter-spacing:.7px;line-height:1.4}
+@media(max-width:650px){.college-name-text{margin-top:12px;padding:4px 0;font-size:12px;letter-spacing:.2px}}
